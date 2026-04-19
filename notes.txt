@@ -1,0 +1,45 @@
+Computer Ecosystem Notes
+
+A computer ecosystem is a system where different hardware, software, and users work together to perform tasks.
+
+Components of Computer Ecosystem:
+
+1. Hardware:
+Physical parts of a computer like keyboard, mouse, monitor, CPU, printer, etc.
+
+2. Software:
+Programs that run on a computer like operating system, apps, and tools.
+
+3. Operating System (OS):
+It controls the computer and helps hardware and software work together.
+Examples: :contentReference[oaicite:0]{index=0}, :contentReference[oaicite:1]{index=1}, :contentReference[oaicite:2]{index=2}
+
+4. Users:
+People who use computers to perform tasks like students, teachers, developers, etc.
+
+5. Network:
+Connection between computers to share data and resources (like Internet, LAN).
+
+6. Data:
+Information that is processed and stored in a computer.
+
+How Computer Ecosystem Works:
+- User gives input through input devices.
+- Software processes the data.
+- Hardware displays output.
+- All parts work together smoothly.
+
+Example:
+When you open a browser:
+- Hardware (keyboard, screen) is used
+- Software (browser + OS) runs
+- Internet (network) provides data
+
+Importance:
+- Makes work faster and easier
+- Helps in communication
+- Supports learning and business
+- Connects people globally
+
+Conclusion:
+A computer ecosystem is important because all its parts depend on each other to function properly.
